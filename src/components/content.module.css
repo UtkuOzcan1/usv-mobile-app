@@ -1,0 +1,241 @@
+/* Shared styles for the content sections (cards, lists, icon badges). */
+
+.iconBadge {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  color: var(--accent-soft);
+  background: linear-gradient(
+    160deg,
+    rgba(56, 189, 248, 0.18),
+    rgba(37, 99, 235, 0.06)
+  );
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  box-shadow: inset 0 0 14px rgba(56, 189, 248, 0.12);
+}
+
+.iconBadge svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cardTitle {
+  margin-top: 16px;
+  font-size: 18.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-1);
+}
+
+.cardText {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--text-3);
+}
+
+.index {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-4);
+  letter-spacing: 0.05em;
+}
+
+/* Key-point list (concept) */
+.points {
+  margin-top: 22px;
+  display: grid;
+  gap: 12px;
+}
+
+.point {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px 16px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.point svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+  margin-top: 1px;
+}
+
+.point span {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+/* Horizontal mission card variant */
+.missionCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.missionBody {
+  flex: 1;
+}
+
+/* Comparison */
+.compareGrid {
+  margin-top: 26px;
+  display: grid;
+  gap: 16px;
+}
+
+.compareCard {
+  padding: 22px;
+}
+
+.compareCard--usv {
+  border-color: rgba(56, 189, 248, 0.3);
+  background: linear-gradient(
+    180deg,
+    rgba(56, 189, 248, 0.1),
+    rgba(56, 189, 248, 0.02)
+  );
+  box-shadow: 0 24px 50px -24px var(--glow);
+}
+
+.compareHead {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.compareHead h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-1);
+}
+
+.compareList {
+  display: grid;
+  gap: 12px;
+}
+
+.compareItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.compareItem svg {
+  flex: none;
+  width: 19px;
+  height: 19px;
+  margin-top: 1px;
+}
+
+.iconNeg {
+  color: var(--text-4);
+}
+.iconPos {
+  color: var(--accent);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.tag--muted {
+  color: var(--text-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.tag--accent {
+  color: #052235;
+  background: linear-gradient(180deg, var(--accent), var(--accent-strong));
+}
+
+/* Info section */
+.infoList {
+  margin-top: 26px;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.015)
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 17px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoKey {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-4);
+}
+
+.infoVal {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text-1);
+  text-align: right;
+}
+
+.footer {
+  margin-top: 34px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-4);
+}
+
+.footerLogo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-2);
+}
+
+.footerMark {
+  width: 26px;
+  height: 26px;
+}

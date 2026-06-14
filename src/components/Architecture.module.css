@@ -1,0 +1,152 @@
+.diagram {
+  margin-top: 26px;
+  padding: 24px 20px 28px;
+  border-radius: var(--r-lg);
+  background: linear-gradient(180deg, rgba(7, 12, 22, 0.7), rgba(11, 17, 32, 0.5));
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.diagram::after {
+  /* subtle grid backdrop */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(120% 80% at 50% 0%, #000, transparent 75%);
+  pointer-events: none;
+}
+
+.flow {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.nodeWrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.node {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 14px 18px;
+  border-radius: var(--r-md);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--border-strong);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.nodeStep {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--accent-soft);
+  margin-bottom: 4px;
+}
+
+.nodeLabel {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-1);
+  letter-spacing: -0.01em;
+}
+
+.nodeSub {
+  font-size: 11.5px;
+  color: var(--text-3);
+  margin-top: 2px;
+}
+
+.connector {
+  width: 2px;
+  height: 26px;
+  background: linear-gradient(180deg, var(--accent), rgba(56, 189, 248, 0.1));
+  position: relative;
+}
+
+.connector::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid var(--accent);
+}
+
+.motors {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.motorNode {
+  flex: 1;
+  max-width: 145px;
+  padding: 16px 12px;
+  border-color: rgba(56, 189, 248, 0.32);
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.12), rgba(37, 99, 235, 0.04));
+  box-shadow: 0 0 22px var(--glow-soft);
+}
+
+/* Sensors */
+.sensors {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: var(--r-lg);
+  border: 1px dashed rgba(56, 189, 248, 0.28);
+  background: rgba(56, 189, 248, 0.04);
+}
+
+.sensorsTitle {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+}
+
+.sensorGrid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.sensor {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.sensorNote {
+  margin-top: 14px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-3);
+}
